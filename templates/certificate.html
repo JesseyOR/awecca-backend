@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your AWeCCA Certificate</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1A1A1A;
+            background-color: #F5F5F5;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #FFFFFF;
+        }
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #C23B22;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #0A3A2F;
+        }
+        .logo span {
+            color: #C23B22;
+        }
+        .content {
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .certificate-icon {
+            font-size: 60px;
+            margin: 20px 0;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #C23B22;
+            color: white;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: 600;
+            margin: 20px 10px;
+        }
+        .button-outline {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 1px solid #C23B22;
+            color: #C23B22;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: 600;
+            margin: 20px 10px;
+            background: transparent;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #EEE;
+        }
+        h1 {
+            color: #0A3A2F;
+        }
+        .course-title {
+            color: #C23B22;
+            font-size: 20px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">AWeCCA<span>.</span></div>
+        </div>
+        <div class="content">
+            <div class="certificate-icon">🎓</div>
+            <h1>Congratulations, {{name}}!</h1>
+            <p>You have successfully completed:</p>
+            <div class="course-title">"{{course_title}}"</div>
+            <p>Your certificate is now ready. You can download it below or view it anytime in your dashboard.</p>
+            <div>
+                <a href="{{certificate_link}}" class="button">View Certificate</a>
+                <a href="{{certificate_link}}&download=1" class="button-outline">Download PDF</a>
+            </div>
+            <p style="font-size: 14px; margin-top: 20px;">Certificate ID: {{certificate_id}} (can be verified online)</p>
+        </div>
+        <div class="footer">
+            <p>© {{year}} AWeCCA — Animal Welfare Competence Center for Africa</p>
+            <p>This certificate is issued by AWeCCA and can be verified at AWeCCA.org/verify</p>
+        </div>
+    </div>
+</body>
+</html>

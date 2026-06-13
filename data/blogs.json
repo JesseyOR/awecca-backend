@@ -1,0 +1,29 @@
+[
+  {
+    "id": "blog-1",
+    "title": "AI Disease Prediction Model Reaches 95% Accuracy",
+    "excerpt": "Machine learning algorithm successfully predicts livestock disease outbreaks 3 weeks in advance...",
+    "date": "June 5, 2026",
+    "author": "Dr. James Kamau",
+    "category": "Research",
+    "image": "horses-AWeCCA.jpg"
+  },
+  {
+    "id": "blog-2",
+    "title": "Youth Animal Welfare Ambassadors Program Expands to 50 Schools",
+    "excerpt": "Building a generation of compassionate leaders through school clubs and mentorship...",
+    "date": "May 28, 2026",
+    "author": "Sarah Achieng",
+    "category": "Community",
+    "image": "chics-AWeCCA.jpg"
+  },
+  {
+    "id": "blog-3",
+    "title": "Climate-Resilient Livestock: Success Stories from Turkana",
+    "excerpt": "How pastoralist communities are adapting to drought through sustainable practices...",
+    "date": "May 20, 2026",
+    "author": "Dr. Peter Lokwawi",
+    "category": "Sustainability",
+    "image": "goats-AWeCCA.jpg"
+  }
+]

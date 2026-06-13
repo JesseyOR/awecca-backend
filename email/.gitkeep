@@ -1,0 +1,16 @@
+# Email templates and handlers
+# 
+# Templates needed:
+# - welcome-email.html
+# - reset-password.html
+# - course-enrollment.html
+# - certificate-issued.html
+# - event-registration.html
+# - newsletter-welcome.html
+# - contact-reply.html
+# 
+# Services to integrate:
+# - SendGrid
+# - Mailchimp
+# - AWS SES
+# - Mailgun

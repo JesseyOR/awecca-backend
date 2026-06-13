@@ -1,0 +1,29 @@
+[
+  {
+    "id": "event-1",
+    "title": "African One Health Summit 2026",
+    "description": "Africa's premier gathering for animal welfare, human health, and environmental sustainability professionals.",
+    "date": "June 5-7, 2026",
+    "location": "Kigali, Rwanda",
+    "type": "Conference",
+    "featured": true
+  },
+  {
+    "id": "event-2",
+    "title": "Animal Welfare Policy Forum",
+    "description": "High-level policy dialogue bringing together lawmakers and animal welfare experts to advance legislation.",
+    "date": "July 15, 2026",
+    "location": "Nairobi, Kenya (Hybrid)",
+    "type": "Policy Dialogue",
+    "featured": false
+  },
+  {
+    "id": "event-3",
+    "title": "Youth Leadership Bootcamp",
+    "description": "Intensive 5-day residential program equipping young African leaders with skills to drive animal welfare change.",
+    "date": "September 5-9, 2026",
+    "location": "Kampala, Uganda",
+    "type": "Leadership Training",
+    "featured": false
+  }
+]

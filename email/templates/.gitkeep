@@ -1,0 +1,6 @@
+# Email template HTML files
+# 
+# Example structure:
+# - templates/welcome.html
+# - templates/reset-password.html
+# - templates/certificate.html

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to AWeCCA</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            background: #f4f7f6;
+            line-height: 1.5;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0A3A2F 0%, #1A5A4A 100%);
+            padding: 48px 32px;
+            text-align: center;
+            position: relative;
+        }
+        .hero-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 16px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(8px);
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .hero-icon svg {
+            width: 44px;
+            height: 44px;
+            stroke: white;
+            stroke-width: 1.5;
+        }
+        .hero-section h1 {
+            color: #FFFFFF;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .hero-section p {
+            color: rgba(255,255,255,0.85);
+            font-size: 14px;
+        }
+        .content-section {
+            padding: 40px 32px;
+            background: white;
+        }
+        .welcome-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #0A3A2F;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+        .welcome-text {
+            color: #4A6A5A;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        .highlight-box {
+            background: rgba(10, 58, 47, 0.05);
+            border-left: 4px solid #C23B22;
+            padding: 20px;
+            border-radius: 16px;
+            margin: 24px 0;
+        }
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            color: #4A6A5A;
+            font-size: 14px;
+        }
+        .highlight-item svg {
+            width: 16px;
+            height: 16px;
+            stroke: #C23B22;
+            flex-shrink: 0;
+        }
+        .button-container {
+            text-align: center;
+            margin: 32px 0;
+        }
+        .verify-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #C23B22, #A22E18);
+            color: white;
+            text-decoration: none;
+            padding: 14px 36px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            box-shadow: 0 4px 15px rgba(194,59,34,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .verify-button svg {
+            width: 18px;
+            height: 18px;
+            stroke: white;
+        }
+        .verify-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(194,59,34,0.4);
+        }
+        .info-card {
+            background: #F8F8FA;
+            border-radius: 20px;
+            padding: 20px;
+            margin: 24px 0;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .info-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .info-header svg {
+            width: 18px;
+            height: 18px;
+            stroke: #C23B22;
+        }
+        .info-card p {
+            color: #4A6A5A;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        .info-card p strong {
+            color: #0A3A2F;
+        }
+        .benefits-list {
+            margin-top: 12px;
+            padding-left: 24px;
+        }
+        .benefits-list li {
+            color: #4A6A5A;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+        .expiry-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFF8E1;
+            border: 1px solid #FFE082;
+            padding: 10px 20px;
+            border-radius: 40px;
+            font-size: 13px;
+            color: #B8860B;
+            margin: 16px 0;
+        }
+        .expiry-note svg {
+            width: 14px;
+            height: 14px;
+            stroke: #B8860B;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 16px 0;
+        }
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            background: rgba(10,58,47,0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .social-icon svg {
+            width: 18px;
+            height: 18px;
+            stroke: #0A3A2F;
+        }
+        .social-icon:hover {
+            background: #C23B22;
+        }
+        .social-icon:hover svg {
+            stroke: white;
+        }
+        .footer-section {
+            background: #F9FBF9;
+            padding: 32px;
+            text-align: center;
+            border-top: 1px solid #E0E8E0;
+        }
+        .footer-logo {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0A3A2F;
+            margin-bottom: 16px;
+        }
+        .footer-logo span {
+            color: #C23B22;
+        }
+        .footer-text {
+            color: #7A8B7A;
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+        .footer-links {
+            margin: 20px 0 16px;
+        }
+        .footer-links a {
+            color: #0A3A2F;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .footer-links a:hover {
+            color: #C23B22;
+        }
+        .legal-links {
+            margin-top: 16px;
+        }
+        .legal-links a {
+            color: #7A8B7A;
+            text-decoration: none;
+            font-size: 10px;
+            margin: 0 8px;
+        }
+        .legal-links a:hover {
+            color: #C23B22;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 16px !important;
+            }
+            .content-section {
+                padding: 24px 20px;
+            }
+            .welcome-title {
+                font-size: 22px;
+            }
+            .hero-section {
+                padding: 32px 20px;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 32px 16px; background: #f4f7f6;">
+    <div class="email-container">
+        <!-- Hero Section with Lucide Icon -->
+        <div class="hero-section">
+            <div class="hero-icon">
+                <i data-lucide="heart-handshake"></i>
+            </div>
+            <h1>AWeCCA</h1>
+            <p>Animal Welfare Competence Center for Africa</p>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="content-section">
+            <h2 class="welcome-title">Welcome, ${name}! 👋</h2>
+            <p class="welcome-text">Thank you for joining the <strong style="color: #0A3A2F;">Animal Welfare Competence Center for Africa</strong>. We're excited to have you as part of our community dedicated to accelerating animal welfare across Africa.</p>
+            
+            <div class="highlight-box">
+                <div class="highlight-item">
+                    <i data-lucide="sparkles"></i>
+                    <span><strong>What you can do next:</strong></span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="check"></i>
+                    <span>Access our e-learning platform</span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="check"></i>
+                    <span>Join community discussions</span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="check"></i>
+                    <span>Receive impact stories and updates</span>
+                </div>
+                <div class="highlight-item">
+                    <i data-lucide="check"></i>
+                    <span>Apply for opportunities (scholarships, grants, fellowships)</span>
+                </div>
+            </div>
+            
+            <p class="welcome-text" style="margin-top: 0;">Please verify your email address to get started with AWeCCA:</p>
+            
+            <div class="button-container">
+                <a href="${verificationLink}" class="verify-button">
+                    <i data-lucide="mail-check"></i>
+                    Verify Email Address →
+                </a>
+            </div>
+            
+            <div class="info-card">
+                <div class="info-header">
+                    <i data-lucide="lock"></i>
+                    <p><strong>Why verify your email?</strong></p>
+                </div>
+                <p>Verification helps us ensure you receive important updates about programs, research opportunities, community events, and exclusive opportunities from our partners.</p>
+                <p style="margin-top: 8px;">After verification, you'll gain full access to:</p>
+                <ul class="benefits-list">
+                    <li>✓ Free e-learning courses</li>
+                    <li>✓ Scholarship and grant opportunities</li>
+                    <li>✓ Networking with animal welfare professionals</li>
+                    <li>✓ Exclusive research publications</li>
+                </ul>
+            </div>
+            
+            <div style="text-align: center;">
+                <span class="expiry-note">
+                    <i data-lucide="clock"></i>
+                    This verification link expires in <strong>24 hours</strong>
+                </span>
+            </div>
+            
+            <div class="highlight-item" style="justify-content: center; gap: 5px; margin-top: 20px; color: #7A8B7A; font-size: 13px;">
+                <i data-lucide="shield"></i>
+                <span>If you didn't create an account with AWeCCA, please ignore this email. No further action is needed.</span>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer-section">
+            <div class="footer-logo">AWeCCA<span>.</span></div>
+            <div class="footer-links">
+                <a href="https://AWeCCA.org/pages/primary/about.html">About Us</a>
+                <a href="https://AWeCCA.org/pages/primary/our-work.html">Our Impact</a>
+                <a href="https://AWeCCA.org/pages/primary/contact.html">Contact</a>
+                <a href="https://AWeCCA.org/pages/primary/programs.html">Programs</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i data-lucide="facebook"></i></a>
+                <a href="#" class="social-icon"><i data-lucide="twitter"></i></a>
+                <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+                <a href="#" class="social-icon"><i data-lucide="linkedin"></i></a>
+            </div>
+            <p class="footer-text">© 2026 AWeCCA — Animal Welfare Competence Center for Africa</p>
+            <p class="footer-text">Makerere University, College of Veterinary Medicine, Kampala, Uganda</p>
+            <p class="footer-text" style="font-size: 11px; margin-top: 16px;">This email was sent to you as part of your registration with AWeCCA.</p>
+            <div class="legal-links">
+                <a href="#">Unsubscribe</a> | 
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

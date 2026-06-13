@@ -1,0 +1,26 @@
+[
+  {
+    "email": "omallajessey1@gmail.com",
+    "preferences": {
+      "blog": true,
+      "programs": true,
+      "events": true,
+      "opportunities": true,
+      "research": true,
+      "stories": true
+    },
+    "subscribedAt": "2026-06-08T11:09:48.304Z"
+  },
+  {
+    "email": "omallajessey4@gmail.com",
+    "preferences": {
+      "blog": true,
+      "programs": true,
+      "events": true,
+      "opportunities": true,
+      "research": true,
+      "stories": true
+    },
+    "subscribedAt": "2026-06-08T11:24:24.049Z"
+  }
+]

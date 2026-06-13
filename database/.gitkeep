@@ -1,0 +1,19 @@
+# Database files
+# 
+# For SQLite: users.db, courses.db
+# For MySQL/PostgreSQL: schema files
+# 
+# Tables needed:
+# - users
+# - courses
+# - enrollments
+# - course_progress
+# - certificates
+# - blog_posts
+# - events
+# - event_registrations
+# - opportunities
+# - applications
+# - newsletter_subscribers
+# - contact_messages
+# - donations

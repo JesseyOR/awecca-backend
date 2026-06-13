@@ -1,0 +1,18 @@
+# Backend API endpoints
+# Structure for future API development
+# 
+# Recommended endpoints:
+# - /api/auth/login
+# - /api/auth/register
+# - /api/auth/logout
+# - /api/users/profile
+# - /api/courses
+# - /api/courses/:id
+# - /api/courses/:id/enroll
+# - /api/courses/:id/progress
+# - /api/contact
+# - /api/newsletter
+# - /api/donations
+# - /api/opportunities
+# - /api/events
+# - /api/blog

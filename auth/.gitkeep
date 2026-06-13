@@ -1,0 +1,13 @@
+# Authentication handlers
+# 
+# Files to implement:
+# - login.php or login.js (Node.js)
+# - register.php
+# - logout.php
+# - verify-token.php
+# - reset-password.php
+# - forgot-password.php
+# 
+# JWT token management
+# Session handling
+# OAuth integration (Google, LinkedIn)
